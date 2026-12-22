@@ -1,11 +1,6 @@
 #include <climits>
 #include <vector>
-
 using namespace std;
-
-// LeetCode 414: Third Maximum Number
-// https://leetcode.com/problems/third-maximum-number/
-
 class Solution {
 public:
     int thirdMax(vector<int>& nums) {
@@ -13,12 +8,10 @@ public:
         long first = LONG_MIN;
         long second = LONG_MIN;
         long third = LONG_MIN;
-
         for (int i = 0; i < n; i++) {
             if (nums[i] == first || nums[i] == second || nums[i] == third) {
                 continue;
             }
-
             if (nums[i] > first) {
                 third = second;
                 second = first;
